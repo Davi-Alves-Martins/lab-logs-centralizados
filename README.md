@@ -22,10 +22,11 @@ Cliente (`/etc/rsyslog.d/50-default.conf`):
 Depois, em cada máquina: `sudo systemctl restart rsyslog`
 
 ## Testes
-![Configuração do cliente](1-cliente-config.png)
-![Porta aberta no servidor](2-servidor-porta.png)
-![Envio pelo cliente](3-cliente-envio.png)
-![Log recebido no servidor](4-servidor-log.png)
+![Configuração do cliente](1-client-config.png)
++
+![Configuração do servidor](2-server-config.png)
++
+![Log enviado pelo cliente e recebido no servidor](4-result.png)
 
 ## Problema encontrado
 A conexão estava ativa, mas o log não era gravado. Com o `tcpdump`,
