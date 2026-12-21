@@ -17,7 +17,7 @@ input(type="imtcp" port="514")
 ```
 Cliente (`/etc/rsyslog.d/50-default.conf`):
 ```
-*.* @@IP_DO_SERVIDOR:514
+*.* @@192.168.15.139:514
 ```
 Depois, em cada máquina: `sudo systemctl restart rsyslog`
 
